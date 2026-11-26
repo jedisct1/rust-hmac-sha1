@@ -6,7 +6,6 @@ edition = "2018"
 description = "SHA1 hashing and HMAC-SHA1 message authentication in pure Rust, with streaming APIs and no_std support"
 keywords = ["sha1", "hmac", "hash", "authentication", "no-std"]
 repository = "https://github.com/jedisct1/rust-hmac-sha1"
-homepage = "https://github.com/jedisct1/rust-hmac-sha1"
 categories = ["algorithms", "cryptography", "no-std"]
 license = "ISC"
 include = ["src/**", "Cargo.toml", "README.md", "LICENSE"]
