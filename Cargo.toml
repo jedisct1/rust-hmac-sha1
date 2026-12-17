@@ -1,6 +1,6 @@
 [package]
 name = "hmac-sha1-compact"
-version = "1.1.9"
+version = "1.1.10"
 authors = ["Frank Denis <github@pureftpd.org>"]
 edition = "2018"
 description = "SHA1 hashing and HMAC-SHA1 message authentication in pure Rust, with streaming APIs and no_std support"
